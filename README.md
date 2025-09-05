@@ -1,0 +1,2 @@
+This repo describes the grammar of the [Lambdapi language](https://github.com/Deducteam/lambdapi) which is provided under an appropriate license.  
+It is especially useful for adding Lambdapi to [linguist](https://github.com/github-linguist/linguist).
